@@ -187,11 +187,14 @@ a::after {
 
 a:hover::after {
   width: 100%;
+  transform: translateZ(0);
 }
 
 a:hover {
   color: hwb(37 38% 0%);
   cursor: pointer;
+  /* text-decoration: underline;
+  text-underline-offset: 4px; */
   
 }
 
@@ -210,3 +213,4 @@ a:hover {
 .x-text :hover{
   background-color:#8b4513;
 }
+
